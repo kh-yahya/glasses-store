@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "name": "Aviator Classic Gold",
+        "category": "Sunglasses",
+        "tags": ["Men", "Luxury"],
+        "price": "$299",
+        "description": "The quintessential aviator silhouette featuring a gold-plated frame and polarized lenses for ultimate clarity and style.",
+        "image": "assets/images/product-1.jpg",
+        "featured": true
+    },
+    {
+        "id": 2,
+        "name": "Modern Minimalist",
+        "category": "Optical",
+        "tags": ["Women", "Luxury"],
+        "price": "$245",
+        "description": "Sleek, lightweight titanium frames designed for all-day comfort without compromising on contemporary elegance.",
+        "image": "assets/images/product-2.jpg",
+        "featured": true
+    },
+    {
+        "id": 3,
+        "name": "Midnight Wayfarer",
+        "category": "Sunglasses",
+        "tags": ["Men", "Women"],
+        "price": "$180",
+        "description": "A bold take on a classic shape, finished in a deep navy matte acetate with dark tinted lenses.",
+        "image": "assets/images/product-1.jpg",
+        "featured": false
+    },
+    {
+        "id": 4,
+        "name": "Starlight Cat-Eye",
+        "category": "Sunglasses",
+        "tags": ["Women", "Luxury"],
+        "price": "$320",
+        "description": "Dramatic cat-eye frames with subtle gold accents at the temples, perfect for a high-fashion statement.",
+        "image": "assets/images/product-2.jpg",
+        "featured": true
+    },
+    {
+        "id": 5,
+        "name": "Executive Square",
+        "category": "Optical",
+        "tags": ["Men"],
+        "price": "$210",
+        "description": "Professional square frames that command respect, crafted from premium Italian acetate.",
+        "image": "assets/images/product-1.jpg",
+        "featured": false
+    },
+    {
+        "id": 6,
+        "name": "Oceanic Round",
+        "category": "Sunglasses",
+        "tags": ["Women", "Sunglasses"],
+        "price": "$195",
+        "description": "Retro-inspired round frames with a unique blue gradient lens, capturing the essence of the coast.",
+        "image": "assets/images/product-2.jpg",
+        "featured": false
+    }
+]

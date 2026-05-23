@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Eyewear | Luxury Optical Store</title>
+    <meta name="description" content="Discover our curated collection of luxury eyewear. Premium sunglasses and optical frames for men and women. Contact us via WhatsApp for inquiries.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">LUXE VISION</a>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#catalog">Catalog</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Timeless Elegance <br> For Your Vision</h1>
+                    <p>Experience the perfect blend of luxury and clarity with our exclusive collection of premium eyewear from world-renowned designers.</p>
+                    <div class="hero-btns">
+                        <a href="#catalog" class="btn btn-primary">Browse Collection</a>
+                        <a href="https://wa.me/YOUR_PHONE_NUMBER" class="btn btn-outline" target="_blank">Contact on WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Section -->
+        <section id="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Models</h2>
+                    <p>Our handpicked selection of this season's most prestigious frames.</p>
+                </div>
+                <div class="product-grid" id="featured-grid">
+                    <!-- Featured products will be loaded here via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Catalog Section -->
+        <section id="catalog">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Full Collection</h2>
+                    <p>Explore our complete gallery of luxury sunglasses and optical frames.</p>
+                </div>
+
+                <div class="search-container">
+                    <input type="text" id="search-input" class="search-input" placeholder="Search by model name...">
+                </div>
+
+                <div class="filters" id="category-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="Men">Men</button>
+                    <button class="filter-btn" data-filter="Women">Women</button>
+                    <button class="filter-btn" data-filter="Sunglasses">Sunglasses</button>
+                    <button class="filter-btn" data-filter="Optical">Optical</button>
+                    <button class="filter-btn" data-filter="Luxury">Luxury</button>
+                </div>
+
+                <div class="product-grid" id="catalog-grid">
+                    <!-- Catalog products will be loaded here via JS -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <div class="section-header" style="text-align: left;">
+                            <h2 style="display: block;">Our Legacy</h2>
+                        </div>
+                        <p style="margin-bottom: 20px;">Founded on the principles of luxury, precision, and style, Luxe Vision has been the premier destination for discerning eyewear enthusiasts for over two decades.</p>
+                        <p>We curate only the finest frames from global fashion houses, ensuring that every piece in our collection represents the pinnacle of craftsmanship and design. Our expert opticians are dedicated to helping you find the perfect pair that complements your unique style and visual needs.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="assets/images/lifestyle-1.jpg" alt="Luxury Store Interior">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <p>Visit our boutique or reach out to us directly for inquiries and appointments.</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-info-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <h4>WhatsApp</h4>
+                        <p>Chat with us instantly</p>
+                        <a href="https://wa.me/YOUR_PHONE_NUMBER" target="_blank" style="color: var(--accent-color);">+1 (234) 567-890</a>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fab fa-instagram"></i>
+                        <h4>Instagram</h4>
+                        <p>Follow our latest styles</p>
+                        <a href="https://instagram.com/yourhandle" target="_blank" style="color: var(--accent-color);">@luxevision</a>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-location-dot"></i>
+                        <h4>Location</h4>
+                        <p>123 Luxury Ave, Fashion District</p>
+                        <p>New York, NY 10001</p>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-clock"></i>
+                        <h4>Hours</h4>
+                        <p>Mon - Sat: 10am - 8pm</p>
+                        <p>Sunday: 12pm - 6pm</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <a href="#" class="logo">LUXE VISION</a>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="copyright">
+                    &copy; 2024 Luxe Vision. All rights reserved. Premium Eyewear Collection.
+                </div>
+            </div>
+        </footer>
+
+        <!-- Product Detail Modal -->
+        <div id="product-modal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close">&times;</span>
+                <div class="modal-left">
+                    <img src="" alt="" class="modal-image" id="modal-img">
+                </div>
+                <div class="modal-right">
+                    <p class="product-category" id="modal-category"></p>
+                    <h3 id="modal-name"></h3>
+                    <p class="modal-description" id="modal-desc"></p>
+                    <p class="product-price" id="modal-price" style="font-size: 1.5rem; margin-bottom: 30px;"></p>
+                    <a href="" id="modal-whatsapp" class="btn btn-primary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> I want this model
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/YOUR_PHONE_NUMBER" class="whatsapp-float" target="_blank" id="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
